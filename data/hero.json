@@ -1,24 +1,24 @@
 {
   "name": "Sai Nimisha Kakarla",
-  "title": "Senior Data Analyst · SQL, Python & Tableau",
-  "summary": "I'm a Senior Data Analyst with 6+ years across retail, healthcare and supply chain, building end-to-end analytics in SQL, Python and Tableau. I turn complex, multi-source data into governed KPIs and trusted insights that drive business decisions, from warehouse modeling and data-quality automation to self-serve dashboards.",
+  "title": "Financial Analyst · FP&A, Excel, SQL & Power BI",
+  "summary": "I'm a Financial Analyst with 5+ years at PNC, HCLTech and CloudSphere IT Labs, specializing in FP&A, budgeting, forecasting, financial modeling and reporting. I turn complex financial data into budgets, forecasts and reports that leadership can act on.",
   "location": "Redmond, WA",
   "readouts": [
     {
-      "value": "6+ yrs",
-      "label": "in retail, healthcare and supply chain analytics"
+      "value": "5+ yrs",
+      "label": "in FP&A across banking and IT services"
     },
     {
-      "value": "7",
-      "label": "sources unified into one PostgreSQL warehouse"
+      "value": "+10%",
+      "label": "forecast accuracy on rolling forecasts at PNC"
     },
     {
-      "value": "~50%",
-      "label": "faster dashboard refresh at Neiman Marcus"
+      "value": "−25%",
+      "label": "manual reporting effort with Power Query, Power BI & SQL"
     },
     {
-      "value": "20+",
-      "label": "KPIs defined with finance, merch and marketing"
+      "value": "8",
+      "label": "client engagements in budget-vs-actual reviews at HCLTech"
     }
   ],
   "ctas": [
@@ -41,7 +41,7 @@
   "social": {
     "github": "https://github.com/Nimisharani",
     "linkedin": "https://www.linkedin.com/in/nimisha-reddy-810a84141",
-    "email": "nimmishareddy@gmail.com",
+    "email": "sainimishakakarla@gmail.com",
     "phone": "515-867-9002"
   }
 }

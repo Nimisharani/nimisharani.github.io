@@ -1,18 +1,16 @@
 {
   "paragraphs": [
-    "I build end-to-end analytics: warehouse models, SQL transformation layers, automated data-quality checks and self-serve Tableau dashboards that give business teams a single trusted view of their numbers.",
-    "At Neiman Marcus Groups I unified 7 sources (OMS, POS, product master, marketplace reconciliation, marketing, customer and inventory) into one PostgreSQL warehouse with a star-schema model and slowly changing dimensions, and cut dashboard refresh times by ~50% through query tuning.",
-    "Before that I delivered claims analytics and reusable data-quality scripts at Baylor Scott & White, and at Relevance lab I reduced delivery time by 25% through shipment analysis and saved ~9 hours of manual work per week by automating reporting pipelines.",
-    "I care about numbers people can sign off on: I partner with finance, merchandising and marketing to define KPIs, validate every one against source data through UAT, and document schemas, lineage and logic for easy handoff."
+    "I'm a financial analyst with 5+ years across banking and IT services. I build FP&A models, run monthly budgets and rolling forecasts, and turn income statements, balance sheets and cash flow reports into clear variance and profitability stories for leadership.",
+    "I care about numbers people can sign off on: I automate recurring reporting with Excel Power Query, SQL and Power BI, reconcile billing and invoices back to source records, and use approved AI tools for first-draft variance commentary while keeping every figure validated against the source data."
   ],
   "highlights": [
     {
       "label": "Discipline",
-      "value": "Data analytics"
+      "value": "Financial planning & analysis"
     },
     {
       "label": "Current employer",
-      "value": "Neiman Marcus Groups"
+      "value": "PNC"
     },
     {
       "label": "Base",
@@ -20,15 +18,15 @@
     },
     {
       "label": "Experience",
-      "value": "6+ years"
+      "value": "5+ years"
     },
     {
       "label": "Core stack",
-      "value": "SQL, Python, Tableau"
+      "value": "Advanced Excel, SQL, Power BI"
     },
     {
       "label": "Domains",
-      "value": "Retail, healthcare claims, supply chain"
+      "value": "Banking, IT services, project finance"
     },
     {
       "label": "Degree",

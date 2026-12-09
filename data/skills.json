@@ -1,102 +1,99 @@
 {
   "groups": [
     {
-      "name": "SQL & Databases",
+      "name": "FP&A",
+      "items": [
+        "Financial planning",
+        "Annual budgeting",
+        "Rolling forecasts",
+        "Budget vs. actual",
+        "Variance analysis",
+        "Expense management",
+        "Financial projections"
+      ]
+    },
+    {
+      "name": "Modeling & Corporate Finance",
+      "items": [
+        "Financial modeling",
+        "Cash flow modeling",
+        "Scenario analysis",
+        "Sensitivity analysis",
+        "ROI analysis",
+        "Cost-benefit analysis",
+        "OPEX / CAPEX analysis"
+      ]
+    },
+    {
+      "name": "Financial Statement Analysis",
+      "items": [
+        "Income statement",
+        "Balance sheet",
+        "Cash flow statement",
+        "Working capital",
+        "Revenue analysis",
+        "Cost analysis",
+        "Trend analysis"
+      ]
+    },
+    {
+      "name": "Reporting & Accounting",
+      "items": [
+        "Management reporting",
+        "Financial consolidation",
+        "Month-end close",
+        "General ledger",
+        "Account reconciliation",
+        "Invoice reconciliation",
+        "Revenue recognition",
+        "Internal controls"
+      ]
+    },
+    {
+      "name": "Data & BI",
       "items": [
         "SQL",
-        "PostgreSQL",
-        "CTEs",
-        "Window functions",
-        "Complex joins",
-        "Subqueries",
-        "Query tuning",
-        "EXPLAIN ANALYZE",
-        "Execution plans",
-        "Indexing"
+        "Power BI",
+        "Dashboard development",
+        "KPI tracking",
+        "Data visualization",
+        "Financial data consolidation"
       ]
     },
     {
-      "name": "Python",
+      "name": "Advanced Excel & Automation",
       "items": [
-        "Python",
-        "pandas",
-        "NumPy",
-        "boto3",
-        "Data profiling",
-        "Data cleaning",
-        "Transformation",
-        "Workflow automation"
-      ]
-    },
-    {
-      "name": "Data Modeling & Cloud",
-      "items": [
-        "ETL/ELT",
-        "Staging and warehouse layers",
-        "Star schema",
-        "Fact/dimension design",
-        "Slowly changing dimensions",
-        "Source-to-target mapping",
-        "Delta Lake",
-        "AWS S3",
-        "EC2"
-      ]
-    },
-    {
-      "name": "BI & Visualization",
-      "items": [
-        "Tableau",
-        "Calculated fields",
-        "Parameters",
-        "Interactive dashboards",
         "Excel",
-        "Pivot tables",
-        "KPI reporting",
-        "Data storytelling"
+        "Pivot Tables",
+        "VLOOKUP",
+        "XLOOKUP",
+        "Power Query",
+        "Power Pivot",
+        "Reporting templates",
+        "Reporting automation"
       ]
     },
     {
-      "name": "Statistics & Analytics",
+      "name": "Project & Banking Finance",
       "items": [
-        "KPI design",
-        "Hypothesis testing",
-        "Confidence intervals",
-        "Segmentation",
-        "Correlation",
-        "Trend analysis",
-        "Root-cause analysis"
+        "Banking financial analysis",
+        "Project budgeting",
+        "Project cost analysis",
+        "Client profitability",
+        "Margin analysis",
+        "Resource utilization",
+        "Billing analysis"
       ]
     },
     {
-      "name": "Data Quality & Testing",
+      "name": "AI-Assisted Analytics",
       "items": [
-        "Completeness checks",
-        "Duplicate checks",
-        "Integrity checks",
-        "Source reconciliation",
-        "Business-rule validation",
-        "UAT test design"
-      ]
-    },
-    {
-      "name": "Practices",
-      "items": [
-        "Git",
-        "Technical documentation",
-        "Reproducible workflows",
-        "Requirements gathering",
-        "Stakeholder communication"
-      ]
-    },
-    {
-      "name": "Domains",
-      "items": [
-        "Retail and e-commerce",
-        "Marketplace",
-        "Inventory",
-        "Returns",
-        "Healthcare claims",
-        "Supply chain"
+        "AI-assisted reporting",
+        "Trend summarization",
+        "Anomaly identification",
+        "Data validation",
+        "Workflow automation",
+        "Stakeholder management"
       ]
     }
   ]
